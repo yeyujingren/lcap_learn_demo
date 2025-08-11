@@ -1,0 +1,52 @@
+/**
+* @component myCard
+*/
+:root {
+  /**
+  * @desc 背景颜色
+  * @type color
+  */
+  --my-card-background-color: #fff;
+
+  /**
+  * @desc 边框颜色
+  * @type input
+  */
+  --my-card-border: 1px solid #f0f0f0;
+
+  /**
+  * @desc 背景阴影(选中态)
+  * @type input
+  */
+  --my-card-hover-shadow: 0 2px 4px rgba(0,0,0,0.05);
+
+  /**
+  * @desc title 字体颜色
+  * @type color
+  */
+  --my-card-title-color: #262626;
+
+  /**
+  * @desc extra 字体颜色
+  * @type color
+  */
+  --my-card-extra-color: #1890ff;
+
+  /**
+  * @desc 字体颜色
+  * @type color
+  */
+  --my-card-color: #666;
+
+  /**
+  * @desc 字体颜色(选中态)
+  * @type color
+  */
+  --my-card-color-active: #333;
+
+  /**
+  * @desc 字体大小
+  * @type input
+  */
+  --my-card-font-size: 14px;
+}

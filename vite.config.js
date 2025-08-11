@@ -2,6 +2,8 @@ import { defineConfig } from 'vite';
 import path from 'path';
 import { createVuePlugin as vue2 } from '@lcap/vite-plugin-vue2';
 import { createGenScopedName, lcapPlugin } from '@lcap/builder';
+import Components from 'unplugin-vue-components/vite';
+import { AntDesignVueResolver } from 'unplugin-vue-components/resolvers';
 
 // 设置测试运行的时区
 process.env.TZ = 'Asia/Shanghai';
@@ -29,6 +31,9 @@ export default defineConfig(({ command }) => {
       lcapPlugin({
         type: 'extension',
         framework: 'vue2',
+      }),
+      Components({
+        resolvers: [AntDesignVueResolver()],
       }),
     ],
     resolve: {
